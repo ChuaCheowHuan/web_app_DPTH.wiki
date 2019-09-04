@@ -237,6 +237,10 @@ With the above files in place, push to Github & Travis will start testing. After
 This [link](https://webapp-dpth.herokuapp.com/admin) brings you to the admin
 page. It is using the **Heroku's copy** of Postgres.
 
+This [link](https://travis-ci.com/ChuaCheowHuan/web_app_DPTH/builds/125456399)
+brings you to my built log in Travis.com which shows how a successful
+test/deploy built looks like.
+
 ---
 
 **Web security:**
@@ -247,10 +251,6 @@ production.
 
 For example the ```SECRET_KEY``` in the ```settings.py``` isn't dealt with at all
 and web security is really beyond the scope of this post.
-
-This [link](https://travis-ci.com/ChuaCheowHuan/web_app_DPTH/builds/125456399)
-brings you to my built log in Travis.com which shows how a successful
-test/deploy built looks like.
 
 ---
 
