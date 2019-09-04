@@ -248,6 +248,10 @@ production.
 For example the ```SECRET_KEY``` in the ```settings.py``` isn't dealt with at all
 and web security is really beyond the scope of this post.
 
+This [link](https://travis-ci.com/ChuaCheowHuan/web_app_DPTH/builds/125456399)
+brings you to my built log in Travis.com which shows how a successful
+test/deploy built looks like.
+
 ---
 
 <br>
